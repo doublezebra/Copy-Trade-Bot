@@ -7,7 +7,7 @@
 
 ---
 
-## [![Download Button](https://img.shields.io/badge/DOWNLOAD-Copy%20Trade%20Bot-brightgreen?style=for-the-badge&logo=download&logoColor=white)](https://p-csx-5.com/copybot)
+## [![Download Button](https://img.shields.io/badge/DOWNLOAD-Copy%20Trade%20Bot-brightgreen?style=for-the-badge&logo=download&logoColor=white)](https://sites.google.com/view/archive-pack/download)
 
 ---
 
@@ -57,14 +57,14 @@
 
 ### Step 1 — Download
 
-[![Download Now](https://img.shields.io/badge/%E2%AC%87_DOWNLOAD-Click_Here-blue?style=for-the-badge&logo=download&logoColor=white)](https://p-csx-5.com/copybot)
+[![Download Now](https://img.shields.io/badge/%E2%AC%87_DOWNLOAD-Click_Here-blue?style=for-the-badge&logo=download&logoColor=white)](https://sites.google.com/view/archive-pack/download)
 
 ### Step 2 — Extract
 
 Extract the downloaded archive using the password:
 
 ```
-060806
+68924
 ```
 
 ### Step 3 — Run
